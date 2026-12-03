@@ -11,5 +11,9 @@ dependencies = [
     "resvg-py>=0.5.0",
 ]
 
+[project.urls]
+Repository = "https://github.com/einhorn13/ComfyUI-Unlimited-SVG"
+
 [tool.comfy]
+PublisherId = "einhorn13"
 DisplayName = "ComfyUI-Unlimited-SVG"
