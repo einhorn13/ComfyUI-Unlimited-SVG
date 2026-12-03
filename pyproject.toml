@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-unlimited-svg"
+description = "Native high-speed ComfyUI nodes for Baidu Unlimited-SVG with comfy-kitchen W4A8/W6A8/INT8 quantization, Triton fused MoE/SAM/KV kernels, and lossless SVG speculative decoding."
+version = "0.1.0"
+license = { file = "LICENSE" }
+dependencies = [
+    "safetensors>=0.4.3",
+    "tokenizers>=0.20.0",
+    "Pillow>=10.0.0",
+    "numpy>=1.24.0",
+    "resvg-py>=0.5.0",
+]
+
+[tool.comfy]
+DisplayName = "ComfyUI-Unlimited-SVG"

@@ -1,0 +1,7 @@
+safetensors>=0.4.3
+tokenizers>=0.20.0
+Pillow>=10.0.0
+numpy>=1.24.0
+# Renders SVGs for Render & Compare and scores Best-of-N candidates (cairosvg also works).
+resvg-py>=0.5.0
+# torch, triton and comfy_kitchen come with ComfyUI; without Triton the pack falls back to PyTorch kernels.
