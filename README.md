@@ -12,14 +12,25 @@ With INT8 quantization and our optimized ComfyUI implementation, we measured a *
 
 ## Install
 
-1. Download this repository and place its contents in `ComfyUI/custom_nodes/ComfyUI-Unlimited-SVG/`. The six node IDs are shared with the NidAll pack. Enable one copy at a time.
+Choose one installation method. This extension shares six node IDs with the NidAll pack, so enable only one copy at a time.
+
+### Option 1 — Manual installation
+
+1. Download this repository and place its contents in `ComfyUI/custom_nodes/ComfyUI-Unlimited-SVG/`.
 2. Install `requirements.txt` with the Python interpreter that runs ComfyUI. For Windows portable, run the following from the portable installation directory:
 
    ```powershell
    .\python_embeded\python.exe -m pip install -r .\ComfyUI\custom_nodes\ComfyUI-Unlimited-SVG\requirements.txt
    ```
 
-3. Download [unlimited-svg-int8.safetensors](https://huggingface.co/Einhorn/unlimited-svg-int8/blob/main/unlimited-svg-int8.safetensors) and place it in `ComfyUI/models/unlimited_svg/` and restart ComfyUI. 
+### Option 2 — ComfyUI Manager
+
+1. Open **Manager** in ComfyUI and search the custom node catalog for `comfyui-unlimited-svg`.
+2. Select **ComfyUI-Unlimited-SVG** by `einhorn13` and click **Install**. If the pack is still pending review and does not appear in Manager, use the manual method above. [Registry listing](https://registry.comfy.org/nodes/comfyui-unlimited-svg)
+
+### Finish setup for either method
+
+To generate SVGs from images, download [unlimited-svg-int8.safetensors](https://huggingface.co/Einhorn/unlimited-svg-int8/blob/main/unlimited-svg-int8.safetensors) and place it in `ComfyUI/models/unlimited_svg/`. Restart ComfyUI to load the extension.
 
 ## Model
 
